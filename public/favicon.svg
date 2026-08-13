@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  {/* Circle Background */}
+  <circle cx="32" cy="32" r="30" fill="#0d3822" stroke="#f5c842" stroke-width="3" />
+  
+  {/* Sun Glow */}
+  <circle cx="32" cy="20" r="10" fill="#f5c842" opacity="0.8" />
+  
+  {/* Palm Tree Silhouette */}
+  <path d="M32 46 C33 36 31 26 32 18" stroke="#f5c842" stroke-width="3" stroke-linecap="round" fill="none" />
+  <path d="M32 18 C20 12 10 20 5 30" stroke="#f5c842" stroke-width="2.5" fill="none" />
+  <path d="M32 18 C44 12 54 20 59 30" stroke="#f5c842" stroke-width="2.5" fill="none" />
+  <path d="M32 18 C26 8 16 6 8 12" stroke="#f5c842" stroke-width="2" fill="none" />
+  <path d="M32 18 C38 8 48 6 56 12" stroke="#f5c842" stroke-width="2" fill="none" />
+  
+  {/* Pink HH Badge */}
+  <rect x="18" y="44" width="28" height="12" rx="4" fill="#e8347a" stroke="#ffffff" stroke-width="1" />
+  <text x="32" y="53" text-anchor="middle" font-size="9" font-weight="900" fill="#ffffff" font-family="sans-serif">HH26</text>
+</svg>

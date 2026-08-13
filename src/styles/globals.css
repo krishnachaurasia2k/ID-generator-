@@ -1,0 +1,57 @@
+/* ===== HH GOA 2026 Design Tokens ===== */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Inter:wght@400;500;600;700;800&family=Dela+Gothic+One&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --hh-green-dark: #0d3320;
+  --hh-green: #1a5c35;
+  --hh-green-mid: #2d7a4a;
+  --hh-yellow: #f5c842;
+  --hh-yellow-bright: #ffd700;
+  --hh-pink: #e8347a;
+  --hh-pink-bright: #ff4d8d;
+  --hh-cream: #f5edd8;
+  --hh-cream-dark: #e8d9b8;
+  --hh-white: #ffffff;
+  --hh-dark: #0a1f12;
+
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-gothic: 'Dela Gothic One', sans-serif;
+}
+
+html, body {
+  min-height: 100vh;
+  font-family: var(--font-body);
+  background: var(--hh-dark);
+  color: var(--hh-white);
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-body);
+  border: none;
+  outline: none;
+}
+
+input, textarea {
+  font-family: var(--font-body);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--hh-green-dark); }
+::-webkit-scrollbar-thumb { background: var(--hh-green-mid); border-radius: 3px; }
